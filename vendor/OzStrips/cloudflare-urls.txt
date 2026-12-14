@@ -1,0 +1,5 @@
+# Current Cloudflare tunnel URLs for the VATNZ OzStrips private server and stand allocator.
+# Written by scripts\Start-OzStrips.ps1. OzStrips reads this file from GitHub at startup.
+# A local OzStripsServerUrl.txt / VATNZ.StandAllocatorPlugin.url.txt next to the plugin still overrides these.
+ozstrips=https://fleece-tunes-previously-required.trycloudflare.com/
+standallocator=https://metro-cheats-script-strike.trycloudflare.com
